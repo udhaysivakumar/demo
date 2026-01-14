@@ -1,4 +1,2 @@
 this is my first project
-this is change from feature branch
-
-this is feature 2.0
+this is a new-bug project
